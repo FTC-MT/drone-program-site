@@ -1,6 +1,8 @@
 # Take Flight: Fei Tian College Northern Campus drone program site
 
-Plain static HTML and CSS. No build step, no dependencies, no JavaScript framework. The only script is `js/menu.js`, which draws the shared header and menu.
+Plain static HTML and CSS. No build step, no dependencies, no JavaScript framework. The only script is `js/menu.js`, which draws the shared header, menu and footer.
+
+The pages are meant to be integrated into the college site at northern.feitian.edu/drone, so they follow its look (the sky theme) and use relative links throughout.
 
 ## Files
 - `index.html`: the program page, a summary: hero, who it's for, the course at a glance, the contest at a glance, drone lab, course details.
@@ -8,13 +10,17 @@ Plain static HTML and CSS. No build step, no dependencies, no JavaScript framewo
 - `contest.html`: the contest rules page: the three events with diagrams, requirements and scoring, overall scoring, prizes, safety.
 - `lab.html`: the drone lab page: the tour, flight simulation and software work, internships. Kept short for now and meant to grow.
 - `register.html`: the registration page. It embeds the Google Form in an iframe.
-- `js/menu.js`: the site header and main menu for every page. **Edit the menu only here.** Each page has an empty `<header class="site-header" id="site-header"></header>` followed by `<script src="js/menu.js"></script>`; a new page needs those two lines and an entry in the `MENU` list.
-- `css/styles.css`: all styles. Colors and fonts are defined as variables in `:root` at the top.
-- `images/drone-ball.svg`: the hero illustration.
+- `js/menu.js`: the site header, main menu and footer for every page. **Edit the menu and footer only here.** Each page has an empty `<header class="site-header" id="site-header"></header>` followed by `<script src="js/menu.js"></script>`, and an empty `<footer class="site-footer" id="site-footer"></footer>` at the end; a new page needs those and an entry in the `MENU` list. The footer's `COLLEGE` list links back to northern.feitian.edu.
+- `css/styles.css`: **the theme switch.** One line picks the active theme:
+  - `css/theme-sky.css`: the sky look and feel, matching northern.feitian.edu (navy header and footer, sky-blue backgrounds with clouds, gold buttons, EB Garamond and Lato). This is the current theme.
+  - `css/theme-technical.css`: the original technical look and feel (navy blueprint grid, orange and sky-blue accents, Barlow Condensed and Inter). Also saved as the release `technical-v1`.
+  Each theme file holds all of its own styles, colors (variables in `:root`) and fonts. A style change for the live look goes in the active theme file; a layout change that should survive a theme switch goes in both.
+- `images/drone-ball.svg`: the hero illustration. `images/clouds.svg`: the clouds on the sky theme's backgrounds.
+- `poster/`: the contest poster for high schools, as an editable SVG plus PDF proof and preview, in both looks (`-sky` and `-technical`). See `poster/README.md`.
 
 ## Preview
 From the repo folder: `python3 -m http.server 8000`, then open http://localhost:8000.
-Always preview a change locally and check it at phone width (about 375px) before publishing.
+Always preview a change locally and check it at phone width (about 375px) before publishing. Most visitors are students on phones, so the phone layout matters most.
 
 ## Publishing
 - The live site is GitHub Pages, served from the `main` branch: https://ftc-mt.github.io/drone-program-site/
