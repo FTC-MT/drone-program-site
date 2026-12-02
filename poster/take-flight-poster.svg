@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="11in" height="17in" viewBox="0 0 1100 1700">
+<title>Take Flight drone skills contest poster, 11 x 17 in</title>
+<g id="Background" inkscape:groupmode="layer" inkscape:label="Background">
+<rect width="1100" height="1700" fill="#0B1D3A"/>
+<rect width="1100" height="790" fill="#0F2650"/>
+<line x1="0" y1="0" x2="0" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="68" y1="0" x2="68" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="136" y1="0" x2="136" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="204" y1="0" x2="204" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="272" y1="0" x2="272" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="340" y1="0" x2="340" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="408" y1="0" x2="408" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="476" y1="0" x2="476" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="544" y1="0" x2="544" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="612" y1="0" x2="612" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="680" y1="0" x2="680" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="748" y1="0" x2="748" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="816" y1="0" x2="816" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="884" y1="0" x2="884" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="952" y1="0" x2="952" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="1020" y1="0" x2="1020" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="1088" y1="0" x2="1088" y2="790" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="0" x2="1100" y2="0" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="60" x2="1100" y2="60" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="120" x2="1100" y2="120" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="180" x2="1100" y2="180" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="240" x2="1100" y2="240" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="300" x2="1100" y2="300" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="360" x2="1100" y2="360" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="420" x2="1100" y2="420" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="480" x2="1100" y2="480" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="540" x2="1100" y2="540" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="600" x2="1100" y2="600" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="660" x2="1100" y2="660" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="720" x2="1100" y2="720" stroke="#1E3F75" stroke-width="1.5"/>
+<line x1="0" y1="780" x2="1100" y2="780" stroke="#1E3F75" stroke-width="1.5"/>
+</g>
+<g id="Illustration" inkscape:groupmode="layer" inkscape:label="Illustration">
+<g transform="translate(630 150) scale(1.12)">
+  <ellipse cx="200" cy="200" rx="70" ry="160" fill="none" stroke="#FF8A2A" stroke-width="16"/>
+  <g transform="translate(210 192)">
+    <circle r="96" fill="#0B1D3A" opacity="0.55"/>
+    <circle r="90" fill="none" stroke="#3BA7FF" stroke-width="5"/>
+    <ellipse rx="90" ry="32" fill="none" stroke="#3BA7FF" stroke-width="4"/>
+    <ellipse rx="90" ry="65" fill="none" stroke="#3BA7FF" stroke-width="3"/>
+    <ellipse rx="32" ry="90" fill="none" stroke="#3BA7FF" stroke-width="4"/>
+    <ellipse rx="65" ry="90" fill="none" stroke="#3BA7FF" stroke-width="3"/>
+    <line x1="-40" y1="-15" x2="40" y2="15" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-40" y1="15" x2="40" y2="-15" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="-42" cy="-16" rx="19" ry="5" fill="#9FD3FF"/>
+    <ellipse cx="42" cy="16" rx="19" ry="5" fill="#9FD3FF"/>
+    <ellipse cx="-42" cy="16" rx="19" ry="5" fill="#9FD3FF"/>
+    <ellipse cx="42" cy="-16" rx="19" ry="5" fill="#9FD3FF"/>
+    <rect x="-14" y="-10" width="28" height="20" rx="5" fill="#FF8A2A"/>
+  </g>
+  <path d="M175 50 A 70 160 0 0 1 270 200" fill="none" stroke="#FF8A2A" stroke-width="16"/>
+</g>
+</g>
+<g id="Headline" inkscape:groupmode="layer" inkscape:label="Headline">
+<text x="70" y="112" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#9FD3FF" text-anchor="start" letter-spacing="3">FEI TIAN COLLEGE NORTHERN CAMPUS PRESENTS</text>
+<text x="64" y="300" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="170" font-weight="800" fill="#FFFFFF" text-anchor="start" >DRONE</text>
+<text x="64" y="450" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="170" font-weight="800" fill="#FFFFFF" text-anchor="start" >SKILLS</text>
+<text x="64" y="600" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="170" font-weight="800" fill="#FF8A2A" text-anchor="start" >CONTEST</text>
+<text x="70" y="675" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF" text-anchor="start" >Real skills. Big rewards!</text>
+<text x="70" y="722" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="400" fill="#D5E3F7" text-anchor="start" >For high school students in grades 10–12 and first- and second-year</text>
+<text x="70" y="754" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="400" fill="#D5E3F7" text-anchor="start" >college students. No experience needed, just bring your ambition.</text>
+</g>
+<g id="Prizes" inkscape:groupmode="layer" inkscape:label="Prizes">
+<rect x="70" y="825" width="960" height="300" rx="22" fill="#0F2650" stroke="#FF8A2A" stroke-width="4"/>
+<text x="550.0" y="887" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="36" font-weight="800" fill="#FF8A2A" text-anchor="middle" letter-spacing="1">WIN A SCHOLARSHIP TO FEI TIAN COLLEGE NORTHERN CAMPUS</text>
+<text x="230.0" y="937" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#9FD3FF" text-anchor="middle" letter-spacing="1">1st overall</text>
+<text x="230.0" y="995" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="60" font-weight="800" fill="#FFFFFF" text-anchor="middle" >FULL</text>
+<text x="230.0" y="1045" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="46" font-weight="800" fill="#FFFFFF" text-anchor="middle" >SCHOLARSHIP</text>
+<text x="230.0" y="1080" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#D5E3F7" text-anchor="middle" >Overall Champion</text>
+<text x="550.0" y="937" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#9FD3FF" text-anchor="middle" letter-spacing="1">2nd overall</text>
+<text x="550.0" y="1033" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="92" font-weight="800" fill="#FFFFFF" text-anchor="middle" >$9,000</text>
+<text x="550.0" y="1080" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#D5E3F7" text-anchor="middle" >a year in tuition</text>
+<line x1="390.0" y1="925" x2="390.0" y2="1087" stroke="#1E3F75" stroke-width="2"/>
+<text x="870.0" y="937" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#9FD3FF" text-anchor="middle" letter-spacing="1">3rd overall</text>
+<text x="870.0" y="1033" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="92" font-weight="800" fill="#FFFFFF" text-anchor="middle" >$5,000</text>
+<text x="870.0" y="1080" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#D5E3F7" text-anchor="middle" >a year in tuition</text>
+<line x1="710.0" y1="925" x2="710.0" y2="1087" stroke="#1E3F75" stroke-width="2"/>
+<text x="550.0" y="1159" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17.5" font-weight="500" fill="#D5E3F7" text-anchor="middle" >Plus planned awards: Best Precision Lander · Best Navigator · Best Drone Soccer Pilot · Best Rookie Pilot</text>
+</g>
+<g id="Events" inkscape:groupmode="layer" inkscape:label="Events">
+<text x="70" y="1210" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="34" font-weight="800" fill="#9FD3FF" text-anchor="start" letter-spacing="1">THREE EVENTS · TWO TRIES AT EACH · WE PROVIDE THE DRONES</text>
+<g id="Event-A">
+<rect x="70" y="1232" width="300" height="180" rx="16" fill="#13305E" stroke="#3BA7FF" stroke-width="2"/>
+<circle cx="120" cy="1282" r="28" fill="#FF8A2A"/>
+<text x="120" y="1295" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="38" font-weight="800" fill="#0B1D3A" text-anchor="middle" >A</text>
+<text x="162" y="1276" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start" >Precision Delivery</text>
+<text x="162" y="1303" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start" >and Landing</text>
+<text x="94" y="1354" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="400" fill="#D5E3F7" text-anchor="start" >Land on three pads in order,</text>
+<text x="94" y="1381" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="400" fill="#D5E3F7" text-anchor="start" >racing the clock.</text>
+</g>
+<g id="Event-B">
+<rect x="400" y="1232" width="300" height="180" rx="16" fill="#13305E" stroke="#3BA7FF" stroke-width="2"/>
+<circle cx="450" cy="1282" r="28" fill="#FF8A2A"/>
+<text x="450" y="1295" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="38" font-weight="800" fill="#0B1D3A" text-anchor="middle" >B</text>
+<text x="492" y="1276" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start" >Obstacle Corridor</text>
+<text x="492" y="1303" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start" >Navigation</text>
+<text x="424" y="1354" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="400" fill="#D5E3F7" text-anchor="start" >Fly through four gates</text>
+<text x="424" y="1381" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="400" fill="#D5E3F7" text-anchor="start" >without touching them.</text>
+</g>
+<g id="Event-C">
+<rect x="730" y="1232" width="300" height="180" rx="16" fill="#13305E" stroke="#3BA7FF" stroke-width="2"/>
+<circle cx="780" cy="1282" r="28" fill="#FF8A2A"/>
+<text x="780" y="1295" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="38" font-weight="800" fill="#0B1D3A" text-anchor="middle" >C</text>
+<text x="822" y="1276" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start" >Drone Soccer</text>
+<text x="822" y="1303" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start" >Skills Challenge</text>
+<text x="754" y="1354" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="400" fill="#D5E3F7" text-anchor="start" >Score goals and time your</text>
+<text x="754" y="1381" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="400" fill="#D5E3F7" text-anchor="start" >shot past a moving defender.</text>
+</g>
+</g>
+<g id="Course" inkscape:groupmode="layer" inkscape:label="Course">
+<text x="70" y="1458" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" >Get ready in our five-session course ($300)</text>
+<text x="1030" y="1448" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="20" font-weight="800" fill="#9FD3FF" text-anchor="end" letter-spacing="1">COURSE DATES</text>
+<g id="Course-dates-placeholder"><rect x="790" y="1458" width="240" height="50" rx="10" fill="#FFFFFF" stroke="#3BA7FF" stroke-width="2" stroke-dasharray="8 6"/><text x="910" y="1496" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="40" font-weight="800" fill="#0B1D3A" text-anchor="middle" >MARCH 2027</text></g>
+<text x="70" y="1486" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#D5E3F7" text-anchor="start" >Includes guaranteed passing of the FAA Recreational UAS</text>
+<text x="70" y="1510" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#D5E3F7" text-anchor="start" >Safety Test (TRUST).</text>
+</g>
+<g id="Registration" inkscape:groupmode="layer" inkscape:label="Registration">
+<rect x="0" y="1530" width="1100" height="170" fill="#FF8A2A"/>
+<text x="70" y="1583" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="44" font-weight="800" fill="#0B1D3A" text-anchor="start" >CONTEST DAY</text>
+<g id="Contest-date-placeholder"><rect x="305" y="1544" width="280" height="48" rx="10" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="2" stroke-dasharray="8 6"/><text x="445" y="1582" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="40" font-weight="800" fill="#0B1D3A" text-anchor="middle" >MARCH 2027</text></g>
+<text x="70" y="1620" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#0B1D3A" text-anchor="start" >Fei Tian College Northern Campus · Middletown, NY</text>
+<text x="70" y="1647" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0B1D3A" text-anchor="start" >Scan the code or visit:</text>
+<g id="Website-placeholder"><rect x="70" y="1656" width="560" height="36" rx="20" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="2" stroke-dasharray="8 6"/><text x="350" y="1681" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#0B1D3A" text-anchor="middle" letter-spacing="1">[ WEBSITE ADDRESS ]</text></g>
+<text x="860" y="1578" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="30" font-weight="800" fill="#0B1D3A" text-anchor="end" >SCAN TO</text>
+<text x="860" y="1608" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="30" font-weight="800" fill="#0B1D3A" text-anchor="end" >REGISTER</text>
+<path d="M820 1628 h32 m-10 -9 l10 9 l-10 9" fill="none" stroke="#0B1D3A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="1681" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0B1D3A" text-anchor="end" font-style="italic">Your future takes flight!</text>
+<g id="QR-code-placeholder"><rect x="880" y="1542" width="148" height="148" rx="8" fill="#FFFFFF" stroke="#0B1D3A" stroke-width="2.5" stroke-dasharray="8 6"/><text x="954.0" y="1612" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="30" font-weight="800" fill="#0B1D3A" text-anchor="middle" >QR CODE</text><text x="954.0" y="1638" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1D3A" text-anchor="middle" >placeholder</text></g>
+</g>
+</svg>
