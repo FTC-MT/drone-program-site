@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softer" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+  <!-- Far, hazy band of cloud along the horizon -->
+  <g fill="#FFFFFF" opacity="0.55" filter="url(#softer)">
+    <ellipse cx="200" cy="330" rx="420" ry="70"/>
+    <ellipse cx="820" cy="345" rx="520" ry="60"/>
+    <ellipse cx="1420" cy="330" rx="420" ry="75"/>
+  </g>
+  <!-- Wispy streaks -->
+  <g fill="#FFFFFF" opacity="0.6" filter="url(#soft)">
+    <ellipse cx="160" cy="190" rx="190" ry="14"/>
+    <ellipse cx="330" cy="225" rx="150" ry="10"/>
+    <ellipse cx="1250" cy="170" rx="170" ry="12"/>
+    <ellipse cx="1060" cy="215" rx="120" ry="9"/>
+  </g>
+  <!-- Puffy clouds -->
+  <g fill="#FFFFFF" opacity="0.9" filter="url(#soft)">
+    <g transform="translate(1380 250)">
+      <circle cx="0" cy="0" r="46"/><circle cx="52" cy="-22" r="58"/><circle cx="118" cy="4" r="44"/>
+      <ellipse cx="60" cy="34" rx="120" ry="30"/>
+    </g>
+    <g transform="translate(90 280)">
+      <circle cx="0" cy="0" r="34"/><circle cx="44" cy="-18" r="46"/><circle cx="96" cy="2" r="32"/>
+      <ellipse cx="48" cy="26" rx="96" ry="24"/>
+    </g>
+    <g transform="translate(700 300)" opacity="0.8">
+      <circle cx="0" cy="0" r="30"/><circle cx="40" cy="-14" r="40"/><circle cx="86" cy="2" r="28"/>
+      <ellipse cx="44" cy="22" rx="90" ry="20"/>
+    </g>
+  </g>
+</svg>
